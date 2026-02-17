@@ -1,6 +1,6 @@
 import "../styles/CTA.css";
 import { FaChevronDown } from "react-icons/fa";
-import bg from "../images/cta-bg.jpg";
+import bg from "../images/CTA-bg.jpg";
 
 export default function CTA() {
   return (
