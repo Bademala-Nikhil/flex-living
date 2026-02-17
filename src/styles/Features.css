@@ -98,7 +98,6 @@
     display: flex;
     flex-direction: column;
     gap: 20px; /* exact gap */
-    margin-left: -60px;
   }
 
   /* HEADER */
@@ -110,7 +109,7 @@
     flex-direction: column;
     gap: 12px;
     text-align: center;
-    margin-left: 80px;
+    margin-left: 20px;
   }
 
   .features-header h2 {
@@ -145,6 +144,7 @@
     display: flex;
     flex-direction: column;
     gap: 16px;
+    margin-left: 80px;
   }
 
   /* ICON */
