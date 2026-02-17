@@ -98,6 +98,7 @@
     display: flex;
     flex-direction: column;
     gap: 20px; /* exact gap */
+    margin-left: -60px;
   }
 
   /* HEADER */
@@ -109,7 +110,7 @@
     flex-direction: column;
     gap: 12px;
     text-align: center;
-    margin-left: 100px;
+    margin-left: 80px;
   }
 
   .features-header h2 {
@@ -133,7 +134,7 @@
 
   /* CARD */
   .feature-card {
-    width: 343px;
+    width: 300px;
     height: 188px;
 
     margin: 0 auto;

@@ -93,7 +93,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-      margin-left: -70px;
+      margin-left: -60px;
     gap: 40px; /* exact */
   }
 
@@ -132,7 +132,7 @@
 
   /* CARD */
   .corporate-card {
-    width: 343px;
+    width: 270px;
     height: 170px;
 
     padding: 32px;

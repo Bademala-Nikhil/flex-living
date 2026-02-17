@@ -135,7 +135,7 @@
     align-items: center;
 
     gap: 40px;
-    margin-left: -100px;
+    margin-left: -50px;
   }
 
   /* HEADER */
@@ -167,23 +167,18 @@
   ========================= */
   .slider {
     width: 100%;
-
     display: flex;
-    flex-direction: column;   /* stack vertically */
+    flex-direction: column;
     align-items: center;
-
-    gap: 20px;
-
-    overflow: visible;        /* remove scroll */
-    padding: 0;
+    gap: 16px; /* reduced */
   }
-
   /* CARD */
-  .testimonial-card {
-  width: 343px;
-  height: 304px; /* fixed height */
+.testimonial-card {
+  width: 300px;
+  height: auto;        /* ✅ auto height */
+  min-height: unset;   /* optional reset */
 
-  padding: 32px;
+  padding: 20px;       /* reduced padding */
 
   background: #eee;
   border-radius: 20px 20px 20px 12px;
@@ -191,19 +186,14 @@
   display: flex;
   flex-direction: column;
 
-  gap: 20px;
-
-  overflow: hidden; /* prevent overflow */
+  gap: 16px;           /* reduce gap */
 }
 
   /* USER */
   .user {
-    width: 100%;
-
     display: flex;
     align-items: center;
-
-    gap: 20px;
+    gap: 12px;
   }
 
   .user img {
@@ -224,20 +214,11 @@
     color: #666;
   }
 
-  /* TEXT */
-  .review {
-  width: 100%;
-
-  font-size: 14px;
-  line-height: 1.6;
-  color: #444;
-
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
+ .review {
+    font-size: 14px;
+    line-height: 1.6;
+    overflow: visible;
+  }
 
   /* HIDE ARROWS IN MOBILE */
   .arrows {

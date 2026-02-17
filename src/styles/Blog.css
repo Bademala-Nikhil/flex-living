@@ -45,6 +45,7 @@
 
   display: flex;
   flex-direction: column;
+  margin-left: 50px;
 }
 
 /* IMAGE */
@@ -117,7 +118,7 @@
     align-items: center;
 
     gap: 40px;
-    margin-left: -80px;
+    margin-left: -60px;
   }
 
   /* TITLE */
@@ -126,6 +127,7 @@
     font-size: 28px;
     text-align: center;
     padding: 0;
+    margin-left: 20px;
   }
 
   /* REMOVE SLIDER SCROLL */

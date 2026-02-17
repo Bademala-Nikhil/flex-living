@@ -184,3 +184,47 @@
   font-size: 16px;
   cursor: pointer;
 }
+
+@media (max-width: 768px) {
+
+  .bespoke {
+    width: 100%;
+    max-width: 375px;
+    height: 472px;
+
+    padding: 100px 80px 180px 16px;
+
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .bespoke-content {
+    align-items: flex-start;
+  }
+
+  /* TEXT BOX FIX */
+  .text-box {
+    width: 211px;       /* as per design */
+    height: auto;       /* prevent cut */
+    gap: 40px;
+  }
+
+  /* TITLE */
+  .title-box h2 {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  /* TEXT */
+  .title-box p {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* BUTTON */
+  .book-btn {
+    width: 160px;
+    height: 44px;
+    font-size: 10px;
+  }
+}

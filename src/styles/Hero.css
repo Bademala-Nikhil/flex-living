@@ -113,7 +113,7 @@
 
   /* BACKGROUND IMAGE */
   .hero img {
-    width: 100%;
+    width: 70%;
     height: 100%;
     object-fit: cover;
   }
@@ -124,7 +124,7 @@
     top: 20px;
     left: 0;
 
-    width: 360px;
+    width: 270px;
     padding: 32px;
 
     background: #f5f5f5;
@@ -154,7 +154,7 @@
 .search-bar {
   position: absolute;
   bottom: 20px;
-  left: 40%;
+  left: 28%;
   transform: translateX(-50%);
 
   width: 50%;

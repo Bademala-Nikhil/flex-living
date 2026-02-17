@@ -76,38 +76,41 @@
     flex-direction: column;
     width: 90%;
     height: auto;
+    align-items: center; /* center content */
   }
 
   /* IMAGES STACK */
   .flexible-left {
     width: 100%;
     height: auto;
-
+    display: grid;
     grid-template-columns: 1fr;
-    grid-template-rows: auto;
   }
 
   .flexible-left img {
     width: 75%;
     height: 200px;
-    margin-left: -20px;
+    margin-left: -110px;
   }
 
-  /* REMOVE RADIUS */
   .flexible-left img:first-child {
     border-radius: 20px 20px 0 0;
   }
 
-  /* TEXT */
+  /* TEXT SECTION */
   .flexible-right {
-    width: 80%;
+    width: 100%;
     height: auto;
     padding: 20px;
-    margin-left: -20px;
+    display: block;
+    justify-content: center; /* center text-box */
   }
 
+  /* TEXT BOX FIX */
   .text-box {
-    width: 100%;
+    width: 279px;        /* fixed width */
+    height: auto;
+  min-height: 120px;     /* responsive safety */
   }
 
   .text-box h2 {
